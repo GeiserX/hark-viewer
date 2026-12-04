@@ -121,7 +121,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           newer=$(gh api "repos/$GITHUB_REPOSITORY/compare/$GITHUB_SHA...main" \
-            --jq '[.files[].filename | select(startswith("docs/") or . == "zensical.toml" or . == ".github/workflows/docs.yml" or . == ".github/scripts/site-check.py")] | length')
+            --jq '[.files[].filename | select(startswith("docs/") or startswith("overrides/") or . == "zensical.toml" or . == ".github/workflows/docs.yml" or . == ".github/scripts/site-check.py")] | length')
           echo "site files changed on main since $GITHUB_SHA: $newer"
           if [ "$newer" -gt 0 ]; then echo "stale=true" >> "$GITHUB_OUTPUT"; fi
 

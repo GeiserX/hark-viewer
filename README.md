@@ -53,7 +53,7 @@ The full documentation is at [geiserx.github.io/hark-viewer](https://geiserx.git
 
 ## Support this project
 
-**Disclosure.** The links below are affiliate links. The maintainer may earn a commission at no extra cost to you.
+**Disclosure.** The hosting links below are affiliate links. The maintainer may earn a commission at no extra cost to you.
 
 - Get [20% off your first eligible Hostinger VPS plan](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB) with code `ZETQINFOOMAB`.
 - Get [$20 in Railway starter credit](https://railway.com?referralCode=QfZlHJ) when you sign up through the link and upgrade to a paid plan.

@@ -3,7 +3,7 @@
 Some links below are referral links — using them supports this project at no extra cost to you.
 
 - [Vast.ai](https://cloud.vast.ai/?ref_id=452772): GPUs by the hour, for re-transcribing long recordings with a larger speech model.
-- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): up to 20% off your first 12+ month plan, for a Docker-ready Linux VPS to self-host GeiserX apps.
+- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): up to 20% off your first 12+ month plan (new customers), for a Docker-ready Linux VPS to self-host GeiserX apps.
 
 Every GeiserX discount and way to help is on [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
 

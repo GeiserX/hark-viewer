@@ -106,6 +106,10 @@ flowchart LR
 - A security problem: the [security policy](https://github.com/GeiserX/hark-viewer/blob/main/SECURITY.md), never a public issue.
 - Running the tests and sending a fix: [Development](development.md).
 
+## Support this project
+
+See [Support this project](support.md) for hosting offers and ways to fund development.
+
 ## License
 
 hark-viewer is released under the [GPL-3.0-or-later](https://github.com/GeiserX/hark-viewer/blob/main/LICENSE) license. It drives [hark](https://github.com/PhantomYdn/hark), which is a separate project.

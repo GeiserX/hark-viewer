@@ -106,9 +106,9 @@ flowchart LR
 - A security problem: the [security policy](https://github.com/GeiserX/hark-viewer/blob/main/SECURITY.md), never a public issue.
 - Running the tests and sending a fix: [Development](development.md).
 
-## Support this project
+## Useful tools & discounts
 
-See [Support this project](support.md) for hosting offers and ways to fund development.
+Looking for GPUs by the hour for long transcriptions, or 10% off Raycast Pro? See [Tools & Discounts](tools.md).
 
 ## License
 

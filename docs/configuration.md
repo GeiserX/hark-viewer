@@ -1,3 +1,8 @@
+---
+title: "Environment variables, ports, timeouts, and config file"
+description: "Reference for hark-viewer environment variables and ~/.config/hark-viewer.env: call root, ports, browser, HARK_BIN, MacWhisper, timeouts, and chunking."
+---
+
 # Configuration
 
 | Variable | Default | |

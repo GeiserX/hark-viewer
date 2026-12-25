@@ -1,3 +1,8 @@
+---
+title: "Run unittest suites with fake hark and macOS Python 3.9"
+description: "Run hark-viewer's unittest suite offline with fake hark, mw, and diarizer shims under both PATH python3 and macOS /usr/bin/python3 with PyObjC support."
+---
+
 # Development
 
 ## Tests

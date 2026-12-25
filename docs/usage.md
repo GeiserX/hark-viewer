@@ -1,3 +1,8 @@
+---
+title: "CLI commands, browser URL options, and call folder layout"
+description: "Use hark-viewer commands to record, stop, restart, relabel, and finalize calls, pass call, workspace, and quiet URL options, and inspect call folders."
+---
+
 # Usage
 
 hark writes a call's transcript to a file while people are still speaking. hark-viewer shows that file in the browser as it grows, with a colour per speaker and a clock time per line, and puts Record, Stop, Pause and Mute on the same page. It also ships an [agent skill](https://github.com/GeiserX/hark-viewer/blob/main/SKILL.md), so a coding agent such as Claude Code can start a recording and answer questions about the call while it is happening.

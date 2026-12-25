@@ -1,3 +1,8 @@
+---
+title: "GPU rentals, Raycast launcher, and companion Mac tools"
+description: "Recommended Vast.ai GPU rentals for heavy re-transcription, Raycast Pro discounts for script commands, companion GeiserX projects, and ways to support."
+---
+
 # Useful tools & discounts
 
 Tools and discounts that pair well with hark-viewer, for heavier transcription jobs and a faster Mac workflow.

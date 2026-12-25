@@ -1,3 +1,8 @@
+---
+title: "Architecture, local HTTP API, and hark START parameters"
+description: "How server.py serves the viewer page and joined transcripts, forwards controls to hark's agent on 127.0.0.1, and sends the stereo and liveStreaming keys."
+---
+
 # How it works
 
 ```

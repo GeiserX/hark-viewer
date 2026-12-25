@@ -1,3 +1,8 @@
+---
+title: "Known limits: live speaker labels, pauses, and single mic"
+description: "Understand hark-viewer limits: live speaker reuse, part-1-only relabelling, fixed pause thresholds, default mic capture, clock drift, and call consent."
+---
+
 # Limits
 
 - Live speaker numbers are a guess made as the audio arrives, and two voices can share a number. `hark-viewer relabel` fixes them once the call is over. A line that spans two offline speakers gets the one it overlaps most, because splitting it would need word timings `transcript.json` does not carry.

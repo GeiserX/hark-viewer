@@ -1,3 +1,8 @@
+---
+title: "Fix dead call audio, disowned captures, and start timeouts"
+description: "Diagnose callAudio states, amber quiet warnings, disowned captures, multi-part restarts, agent relaunches after stop waits, and patience timeout limits."
+---
+
 # Troubleshooting
 
 ## When the capture dies mid-call

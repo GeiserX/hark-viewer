@@ -1,3 +1,8 @@
+---
+title: "Use hark-viewer as a Claude Code skill and relabel speakers"
+description: "Install hark-viewer as a Claude Code /record-call skill to query live calls, fix live speaker labels offline with relabel, and split stereo Opus audio."
+---
+
 # As an agent skill
 
 The repository root is a skill. [`SKILL.md`](https://github.com/GeiserX/hark-viewer/blob/main/SKILL.md) sits next to the [`hark-viewer`](https://github.com/GeiserX/hark-viewer/blob/main/hark-viewer) command it runs. For Claude Code:

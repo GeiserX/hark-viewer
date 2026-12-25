@@ -1,3 +1,8 @@
+---
+title: "Install hark with Parakeet and record your first call"
+description: "Install hark 0.4.3 and its Parakeet and diarizer models on Apple Silicon macOS 14.4+, clone hark-viewer, grant audio permissions, and start recording."
+---
+
 # Getting started
 
 ## Requirements

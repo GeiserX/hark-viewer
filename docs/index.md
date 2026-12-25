@@ -1,4 +1,6 @@
 ---
+title: "Live macOS call transcript viewer and controls for hark"
+description: "Browser UI and local server for hark on macOS: watch live speaker-coloured call transcripts, control recording, detect dead captures, and restart calls."
 hide:
   - navigation
 ---

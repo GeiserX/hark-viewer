@@ -1,3 +1,8 @@
+---
+title: "Architecture, local HTTP API, and hark START parameters"
+description: "How server.py proxies viewer.html to hark's remote-control agent on 127.0.0.1, serves joined transcripts, and sends stereo and liveStreaming START keys."
+---
+
 # How it works
 
 ```
